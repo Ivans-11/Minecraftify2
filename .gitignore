@@ -1,0 +1,8 @@
+models/
+__pycache__/
+dist/
+build/
+test/
+output/
+*.spec
+settings.json
