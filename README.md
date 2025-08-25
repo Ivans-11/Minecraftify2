@@ -5,18 +5,18 @@
 English | [中文](README_zh.md)
 
 # Minecraftify2.0
-A tool for converting 3D models to Minecraft, which needs to be used in conjunction with the [**Builder**](https://github.com/Ivans-11/Builder) mod.
+A tool for converting 3D models to Minecraft, which needs to be used in conjunction with the [**Builder**](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) mod.
 
 ## Project Introduction
 This project is a tool for voxelizing 3D models and converting them into blocks in the Minecraft world (JAVA Edition). 
 
 It supports multiple 3D model formats, such as OBJ, STL, GLB, etc., and can perform conversions based on the materials (wool, concrete, terracotta, glass) selected by the user.
 
-**The generated data is saved in a JSON file and can be imported into Minecraft using the Fabric mod [Builder](https://github.com/Ivans-11/Builder).** See the following sections for specific usage instructions.
+**The generated data is saved in a JSON file and can be imported into Minecraft using the Fabric mod [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json).** See the following sections for specific usage instructions.
 
 > This project is upgraded from [Minecraftify1.0](https://github.com/Ivans-11/Minecraftify). The main changes compared to the previous version are:
 > - The old-version dependency libraries in the original project cannot adapt to the new game versions of Minecraft, and it is difficult to update and adapt them. To reduce maintenance costs, the new project no longer uses these dependency libraries to interact with MC.
-> - The new project uses the self-developed Fabric mod [Builder](https://github.com/Ivans-11/Builder) to work with this project, adapting to the latest game version (1.21.8).
+> - The new project uses the self-developed Fabric mod [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) to work with this project, adapting to the latest game version (1.21.8).
 
 ## Installation
 ### For Users
@@ -53,7 +53,7 @@ It supports multiple 3D model formats, such as OBJ, STL, GLB, etc., and can perf
 5. You can expand the advanced options to set the rotation angle, voxel size, etc.
 6. Click the "Convert" button to start the conversion.
 7. After the conversion is completed, a JSON file will be generated, which contains the converted block data. (If you have selected the correct game directory before, the file will be automatically saved to the path required by the subsequent mod; otherwise, you need to manually copy the file to the correct path according to the requirements of the mod.)
-8. Use the Fabric mod [Builder](https://github.com/Ivans-11/Builder) to import the JSON file data into the Minecraft world. For the installation and usage methods of the mod, please refer to its [repository description](https://github.com/Ivans-11/Builder).
+8. Use the Fabric mod [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) to import the JSON file data into the Minecraft world. For the installation and usage methods of the mod, please refer to its [repository description](https://github.com/Ivans-11/Builder).
 ![Minecraft](image/MC.png)
 
 ## Notes

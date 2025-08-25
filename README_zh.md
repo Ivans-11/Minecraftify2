@@ -5,18 +5,18 @@
 [English](README.md) | 中文
 
 # Minecraftify2.0
-三维模型转 Minecraft 工具，需与 [**Builder**](https://github.com/Ivans-11/Builder) 模组配合使用
+三维模型转 Minecraft 工具，需与 [**Builder**](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) 模组配合使用
 
 ## 项目介绍
 本项目是一个用于将3D模型进行体素化并转换为 Minecraft（JAVA版）中的方块数据的工具。
 
 支持多种 3D 模型格式，如 OBJ、STL、GLB 等，并可根据用户选择的材料（羊毛、混凝土、陶瓦、玻璃）进行转换。
 
-**生成数据以 JSON 文件形式保存，可通过 Fabric 模组 [Builder](https://github.com/Ivans-11/Builder) 导入 Minecraft 中**，具体使用说明见后文
+**生成数据以 JSON 文件形式保存，可通过 Fabric 模组 [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) 导入 Minecraft 中**，具体使用说明见后文
 
 > 本项目由 [Minecraftify1.0](https://github.com/Ivans-11/Minecraftify) 升级而来，相较上一版的主要变化为：
 > - 原项目中的旧版本依赖库无法适应 Minecraft 新的游戏版本，且更新适配工作较为困难。为了减少维护成本，新的项目不再使用该依赖库与 MC 交互；
-> - 新项目改用自主开发的 Fabric 模组 [Builder](https://github.com/Ivans-11/Builder) 与本项目配合使用，适配最新的游戏版本（1.21.8）。
+> - 新项目改用自主开发的 Fabric 模组 [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) 与本项目配合使用，适配最新的游戏版本（1.21.8）。
 
 ## 安装说明
 ### 发布版
@@ -57,7 +57,7 @@
 5. 可以展开高级选项，设置旋转角度、体素大小等参数。
 6. 点击"转换"按钮开始转换。
 7. 转换完成后，将生成一份JSON文件，其中包含了转换后的方块数据。（若之前选择了正确的游戏目录，文件将自动保存在后续模组所需的路径；否则您还需要根据模组的要求手动复制文件到正确的路径）
-8. 使用Fabric模组 [Builder](https://github.com/Ivans-11/Builder) 将 JSON 文件数据导入到 Minecraft 世界中。模组的安装和使用方法请参考其[仓库说明](https://github.com/Ivans-11/Builder)。
+8. 使用Fabric模组 [Builder](https://www.curseforge.com/minecraft/mc-mods/builder-from-json) 将 JSON 文件数据导入到 Minecraft 世界中。模组的安装和使用方法请参考其[仓库说明](https://github.com/Ivans-11/Builder)。
 ![Minecraft](image/MC.png)
 
 ## 注意事项
